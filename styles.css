@@ -1,0 +1,212 @@
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --panel: #000000;
+  --text: #f5f5f5;
+  --muted: #8f8f8f;
+  --line: #1d1d1d;
+  --accent: #42f58a;
+  --accent-shadow: #0f8f49;
+  --banner-height: clamp(9rem, 18vw, 14rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  min-height: 70vh;
+  padding: clamp(4rem, 10vw, 8rem) clamp(1.5rem, 6vw, 5rem);
+}
+
+.hero {
+  max-width: 44rem;
+}
+
+.hero__eyebrow {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.hero__copy {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 36rem;
+}
+
+.site-footer {
+  margin-top: 4rem;
+}
+
+.site-footer__panel {
+  padding: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+}
+
+.site-footer__brand {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.site-footer__logo {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background:
+    radial-gradient(circle at 35% 42%, #000 0 18%, transparent 19%),
+    radial-gradient(circle at 65% 42%, #000 0 18%, transparent 19%),
+    #fff;
+}
+
+.site-footer__links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 4rem);
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.site-footer__column h2 {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.site-footer__column a {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  transition: color 180ms ease;
+}
+
+.site-footer__column a:hover {
+  color: var(--text);
+}
+
+.site-footer__meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: end;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer__legal p {
+  margin: 0 0 0.45rem;
+  color: #6f6f6f;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.site-footer__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.site-footer__top span {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.site-footer__qr {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+}
+
+.site-footer__qr figure {
+  margin: 0;
+  text-align: center;
+}
+
+.site-footer__qr-code {
+  width: 5.5rem;
+  height: 5.5rem;
+  margin-bottom: 0.65rem;
+  background:
+    linear-gradient(90deg, #000 0 12%, transparent 12% 18%, #000 18% 30%, transparent 30% 36%, #000 36% 48%, transparent 48% 54%, #000 54% 66%, transparent 66% 72%, #000 72% 84%, transparent 84% 90%, #000 90% 100%),
+  linear-gradient(#000 0 12%, transparent 12% 18%, #000 18% 30%, transparent 30% 36%, #000 36% 48%, transparent 48% 54%, #000 54% 66%, transparent 66% 72%, #000 72% 84%, transparent 84% 90%, #000 90% 100%);
+  background-color: #fff;
+  background-size: 100% 100%;
+}
+
+.site-footer__qr figcaption {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.glitch-banner {
+  position: relative;
+  z-index: 0;
+  height: var(--banner-height);
+  overflow: hidden;
+  background: var(--accent);
+  cursor: crosshair;
+}
+
+.glitch-banner__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 900px) {
+  .site-footer__links,
+  .site-footer__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__top {
+    justify-self: start;
+  }
+
+  .site-footer__qr {
+    justify-content: flex-start;
+  }
+}

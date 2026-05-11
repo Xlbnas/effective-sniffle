@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRAE Footer Glitch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="hero__eyebrow">页脚特效还原</p>
+        <h1>滚动到页脚，在绿色横幅上移动鼠标查看错位效果。</h1>
+        <p class="hero__copy">
+          文字始终静止铺满横幅；只有光标经过的位置会随鼠标移动产生局部切片错位，纵向幅度较小。
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__panel">
+        <div class="site-footer__brand" aria-hidden="true">
+          <span class="site-footer__logo"></span>
+        </div>
+
+        <div class="site-footer__links">
+          <div class="site-footer__column">
+            <h2>服务条款</h2>
+            <a href="#">用户协议</a>
+            <a href="#">隐私协议</a>
+          </div>
+          <div class="site-footer__column">
+            <h2>社区与文档</h2>
+            <a href="#">开发者社区</a>
+            <a href="#">文档</a>
+            <a href="#">更新日志</a>
+          </div>
+          <div class="site-footer__column">
+            <h2>联系我们</h2>
+            <a href="#">建议反馈</a>
+            <a href="#">企业咨询热线 400-850-0030</a>
+            <a href="#">企业采购咨询</a>
+          </div>
+        </div>
+
+        <div class="site-footer__meta">
+          <div class="site-footer__legal">
+            <p>© 2025 北京引力弹弓科技有限公司版权所有</p>
+            <p>京公网安备 11010502053233号</p>
+            <p>京ICP备2023020373号-1</p>
+            <p>北京市朝阳区酒仙桥北路7号50幢1层101</p>
+          </div>
+
+          <button class="site-footer__top" type="button" data-scroll-top>
+            回到顶部
+            <span aria-hidden="true">↑</span>
+          </button>
+
+          <div class="site-footer__qr">
+            <figure>
+              <div class="site-footer__qr-code" aria-hidden="true"></div>
+              <figcaption>关注微信公众号</figcaption>
+            </figure>
+            <figure>
+              <div class="site-footer__qr-code" aria-hidden="true"></div>
+              <figcaption>下载 SOLO 移动端</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <section class="glitch-banner" aria-label="TRAE glitch banner">
+        <canvas class="glitch-banner__canvas"></canvas>
+      </section>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
